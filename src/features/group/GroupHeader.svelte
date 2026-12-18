@@ -112,5 +112,7 @@
     border: 1px solid var(--line);
     font-weight: 600;
     font-size: 14px;
+    white-space: nowrap;
+    flex: none;
   }
 </style>
